@@ -40,6 +40,11 @@ label, [data-testid="stWidgetLabel"], [data-testid="stWidgetLabel"] p {
     padding: 20px;
     border-radius: 12px;
 }
+[data-testid="stMetricValue"],
+[data-testid="stMetricLabel"],
+[data-testid="stMetricLabel"] p {
+    color: white !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
