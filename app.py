@@ -9,7 +9,7 @@ st.set_page_config(
     layout="wide"
 )
 
-model = joblib.load("electricity_model.pkl")
+model = joblib.load("electricity_model (1).pkl")
 
 st.markdown("""
 <style>
