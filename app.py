@@ -1,4 +1,3 @@
-
 import streamlit as st
 import pandas as pd
 import joblib
@@ -19,6 +18,22 @@ st.markdown("""
 }
 h1, h2, h3 {
     color: #60a5fa;
+}
+label, [data-testid="stWidgetLabel"], [data-testid="stWidgetLabel"] p {
+    color: white !important;
+}
+.stButton button {
+    background-color: #2563eb;
+    color: white !important;
+    border: none;
+    font-weight: 600;
+}
+.stButton button p {
+    color: white !important;
+}
+.stButton button:hover {
+    background-color: #1d4ed8;
+    color: white !important;
 }
 [data-testid="stMetric"] {
     background: #17243a;
