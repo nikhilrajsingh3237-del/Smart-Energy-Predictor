@@ -23,4 +23,4 @@ Python, pandas, scikit-learn, joblib, Streamlit, Google Colab
 2. `streamlit run app.py`
 
 ## Author
-Nikhil Singh, Electrical Engineering, BIET Lucknow
+Nikhil Singh, Electrical Engineer, BIET Lucknow
