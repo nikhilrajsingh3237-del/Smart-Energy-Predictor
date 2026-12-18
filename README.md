@@ -5,4 +5,4 @@ Electricity Consumption Prediction using machine learning
 2. streamlit run app.py
 
 ## Model
-Is project mein forest model use kiya gaya hai.
+Is project mein linear regression model use kiya gaya hai.
